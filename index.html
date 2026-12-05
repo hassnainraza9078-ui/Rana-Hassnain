@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rana Hassnain — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0R1RNBHEQL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-0R1RNBHEQL');
+</script>
+</head>
+<body>
+  <!-- Top SaaS Navbar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        <span class="brand-badge">RH</span>
+        <span class="brand-text">Rana Hassnain<span class="dot">.</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#identity">Identity &amp; Interests</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn btn-outline btn-sm" id="copyEmailBtn" title="Copy Gmail">
+          <i class="fa-regular fa-copy"></i>
+          <span>rhasnain353@gmail.com</span>
+        </button>
+        <a href="mailto:rhasnain353@gmail.com" class="btn btn-primary btn-sm">
+          <i class="fa-regular fa-envelope"></i>
+          <span>Email Me</span>
+        </a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow">
+            <span class="status-dot"></span>
+            <span>ICS STUDENT &amp; WEB DEVELOPER • PAKISTAN 🇵🇰</span>
+          </div>
+          <h1>Hi, I'm <span class="highlight">Rana Hassnain</span><span class="dot">.</span></h1>
+          <p class="hero-title">💻 Frontend Developer • ⚙️ Backend &amp; Database Learner • 🚀 AI-Assisted Web Builder</p>
+          <p class="hero-desc">
+            Passionate 11th-grade ICS student from Pakistan, building clean, responsive, and practical web applications while continuously exploring new technologies and real-world software solutions. ✨
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#projects" class="btn btn-primary">
+              <i class="fa-solid fa-layer-group"></i>
+              <span>Explore Projects</span>
+            </a>
+            <a href="#education" class="btn btn-outline">
+              <i class="fa-solid fa-graduation-cap"></i>
+              <span>Education</span>
+            </a>
+            <button class="btn btn-outline" onclick="window.print()">
+              <i class="fa-solid fa-download"></i>
+              <span>Save CV / PDF</span>
+            </button>
+          </div>
+
+          <!-- Radial Fan-Out Interactive Share Widget -->
+          <div class="share-widget-wrapper">
+            <span class="share-label">Quick Connect &amp; Share Profile:</span>
+            <div class="radial-share" id="radialShare">
+              <button class="radial-trigger" id="radialTrigger" aria-expanded="false" aria-label="Share Profile">
+                <span class="trigger-text">SHARE</span>
+                <i class="fa-solid fa-xmark trigger-close"></i>
+              </button>
+              <span class="radial-hint" id="radialHint">Pick a channel</span>
+
+              <div class="radial-items" id="radialItems">
+                <a href="https://github.com/rhassnain353-afk" target="_blank" rel="noopener" class="radial-item item-1" title="GitHub">
+                  <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/hassnain-raza-381196431" target="_blank" rel="noopener" class="radial-item item-2" title="LinkedIn">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+                <a href="https://www.tiktok.com/@rana.hassnain5857" target="_blank" rel="noopener" class="radial-item item-3" title="TikTok">
+                  <i class="fa-brands fa-tiktok"></i>
+                </a>
+                <a href="mailto:rhasnain353@gmail.com" class="radial-item item-4" title="Gmail">
+                  <i class="fa-regular fa-envelope"></i>
+                </a>
+                <button type="button" class="radial-item item-5" id="radialCopyBtn" title="Copy Portfolio Link">
+                  <i class="fa-solid fa-link"></i>
+                </button>
+              </div>
+
+              <div class="copy-toast" id="copyToast">
+                <span class="spinner" id="toastSpinner"></span>
+                <i class="fa-solid fa-circle-check check-icon" id="toastCheck"></i>
+                <span id="toastText">Copying...</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Primary Profile Card (profile1.png) -->
+        <div class="hero-card-col">
+          <div class="profile-card main-profile-card">
+            <div class="profile-img-frame">
+              <img src="profile1.png" alt="Rana Hassnain" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="img-fallback">
+                <i class="fa-solid fa-user-astronaut"></i>
+                <span>Place <strong>profile1.png</strong> in folder</span>
+              </div>
+            </div>
+            <div class="profile-card-footer">
+              <div>
+                <h3>Rana Hassnain</h3>
+                <p>Punjab, Pakistan 🇵🇰</p>
+              </div>
+              <span class="age-pill" id="liveAgeBadge">17 Years Old</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Strip -->
+    <section class="stats-strip">
+      <div class="container stats-grid">
+        <div class="stat-box">
+          <span class="stat-num">04 Feb 2009</span>
+          <span class="stat-lbl">Date of Birth 🎂</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">ICS (11th)</span>
+          <span class="stat-lbl">Computer Science Student 🎓</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">973 Marks</span>
+          <span class="stat-lbl">Matriculation Score 🏆</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">3+ Live Apps</span>
+          <span class="stat-lbl">Deployed Web Projects 🌐</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Secondary Photo Section (profile2.png) -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">ABOUT ME</span>
+          <h2>Who I Am &amp; What Drives Me 🌟</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-photo-card">
+            <div class="profile-img-frame secondary-frame">
+              <img src="profile2.png" alt="Rana Hassnain Casual" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="img-fallback">
+                <i class="fa-solid fa-camera-retro"></i>
+                <span>Place <strong>profile2.png</strong> in folder</span>
+              </div>
+            </div>
+            <div class="about-photo-caption">
+              <span><i class="fa-solid fa-location-dot"></i> Punjab, Pakistan</span>
+              <span><i class="fa-solid fa-mosque"></i> Islam</span>
+            </div>
+          </div>
+
+          <div class="card about-content-card">
+            <h3>Hello! I'm Rana Hassnain 👋</h3>
+            <p>
+              I am a young, self-driven web developer and <strong>ICS (Intermediate in Computer Science)</strong> student from <strong>Punjab, Pakistan</strong> 🇵🇰. My journey in technology started with curiosity about how modern websites and apps work behind the scenes.
+            </p>
+            <p>
+              Today, I focus on building clean, user-friendly <strong>Frontend interfaces</strong> while actively learning <strong>Backend logic and Databases</strong> 💻⚙️. I love exploring new information, experimenting with modern AI-assisted development workflows, and turning everyday ideas into live, working web tools.
+            </p>
+            <p>
+              Beyond coding, I am a huge cricket enthusiast 🏏, a fan of <strong>Babar Azam</strong>, and love adventure &amp; survival knowledge inspired by <strong>Man vs. Wild with Bear Grylls</strong> 🧭🔥.
+            </p>
+
+            <div class="social-pill-row">
+              <a href="https://github.com/rhassnain353-afk" target="_blank" rel="noopener" class="social-pill"><i class="fa-brands fa-github"></i> GitHub</a>
+              <a href="https://www.linkedin.com/in/hassnain-raza-381196431" target="_blank" rel="noopener" class="social-pill"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+              <a href="https://www.tiktok.com/@rana.hassnain5857" target="_blank" rel="noopener" class="social-pill"><i class="fa-brands fa-tiktok"></i> TikTok</a>
+              <a href="https://www.facebook.com/profile.php?id=61583813192636" target="_blank" rel="noopener" class="social-pill"><i class="fa-brands fa-facebook"></i> Facebook</a>
+              <a href="mailto:rhasnain353@gmail.com" class="social-pill"><i class="fa-solid fa-envelope"></i> rhasnain353@gmail.com</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Personal Identity, Region & Interests -->
+    <section id="identity" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">PERSONAL PROFILE</span>
+          <h2>Identity, Background &amp; Interests 🧭</h2>
+        </div>
+
+        <div class="info-cards-grid">
+          <div class="card info-card">
+            <div class="card-icon blue"><i class="fa-solid fa-id-card"></i></div>
+            <h3>Personal Details</h3>
+            <ul class="detail-list">
+              <li><span>Full Name:</span> <strong>Rana Hassnain</strong></li>
+              <li><span>Date of Birth:</span> <strong>4 February 2009</strong></li>
+              <li><span>Age:</span> <strong id="detailAgeText">17 Years</strong></li>
+              <li><span>Religion:</span> <strong>Islam ☪️</strong></li>
+              <li><span>Nationality:</span> <strong>Pakistani 🇵🇰</strong></li>
+            </ul>
+          </div>
+
+          <div class="card info-card">
+            <div class="card-icon emerald"><i class="fa-solid fa-map-location-dot"></i></div>
+            <h3>Region &amp; Languages</h3>
+            <ul class="detail-list">
+              <li><span>Country:</span> <strong>Pakistan 🇵🇰</strong></li>
+              <li><span>Province / Region:</span> <strong>Punjab</strong></li>
+              <li><span>Education Level:</span> <strong>ICS (Intermediate)</strong></li>
+              <li><span>Languages:</span> <strong>Urdu, English</strong></li>
+              <li><span>Availability:</span> <strong>Learning &amp; Open to Collaboration</strong></li>
+            </ul>
+          </div>
+
+          <div class="card info-card">
+            <div class="card-icon amber"><i class="fa-solid fa-compass"></i></div>
+            <h3>Interests &amp; Favorites</h3>
+            <ul class="detail-list">
+              <li><span>Core Passion:</span> <strong>Gaining New Information &amp; Tech 🔍</strong></li>
+              <li><span>Favorite Sport:</span> <strong>Cricket 🏏</strong></li>
+              <li><span>Favorite Player:</span> <strong>Babar Azam ⭐</strong></li>
+              <li><span>Favorite Show:</span> <strong>Man vs. Wild (Bear Grylls) 🏔️</strong></li>
+              <li><span>Creative Hobby:</span> <strong>Web Building &amp; AI Research</strong></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Timeline -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">ACADEMIC JOURNEY</span>
+          <h2>Education &amp; Qualifications 🎓</h2>
+        </div>
+
+        <div class="timeline">
+          <div class="card timeline-card">
+            <div class="timeline-top">
+              <span class="badge badge-blue">Ongoing • ICS (Intermediate)</span>
+              <span class="timeline-year">2026 – Present</span>
+            </div>
+            <h3>Intermediate in Computer Science (ICS)</h3>
+            <p class="inst-name"><i class="fa-solid fa-laptop-code"></i> Computer Science, Mathematics &amp; Physics</p>
+            <p class="timeline-desc">Currently pursuing Intermediate in Computer Science (ICS) while building real-world frontend and backend web projects alongside studies.</p>
+          </div>
+
+          <div class="card timeline-card">
+            <div class="timeline-top">
+              <span class="badge badge-green">Completed • 973 Marks</span>
+              <span class="timeline-year">2024 – 2026</span>
+            </div>
+            <h3>Secondary School Certificate (Matriculation)</h3>
+            <p class="inst-name"><i class="fa-solid fa-award"></i> Score: 973 Marks • Science Group</p>
+            <p class="timeline-desc">Completed Matriculation (2024–2026) with 973 marks and strong academic focus in science and computer studies.</p>
+          </div>
+
+          <div class="card timeline-card">
+            <div class="timeline-top">
+              <span class="badge badge-gray">Completed • Middle (8th Grade)</span>
+              <span class="timeline-year">2024</span>
+            </div>
+            <h3>8th Class (Middle Education)</h3>
+            <p class="inst-name"><i class="fa-solid fa-book-open"></i> Foundational Education</p>
+            <p class="timeline-desc">Completed 8th-grade foundational education in 2024 before advancing to Matriculation.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">TECHNICAL SKILLS</span>
+          <h2>What I Build With 💻</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="card skill-card">
+            <div class="skill-head">
+              <i class="fa-solid fa-code"></i>
+              <h3>Frontend Development</h3>
+            </div>
+            <p>Creating clean, responsive SaaS-style interfaces, smooth CSS animations, and interactive user experiences.</p>
+            <div class="tag-cloud">
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+              <span class="tech-tag">JavaScript (ES6+)</span>
+              <span class="tech-tag">Responsive UI</span>
+              <span class="tech-tag">CSS Animations</span>
+            </div>
+          </div>
+
+          <div class="card skill-card">
+            <div class="skill-head">
+              <i class="fa-solid fa-server"></i>
+              <h3>Backend &amp; Databases</h3>
+            </div>
+            <p>Understanding server-side fundamentals, API integration, authentication, and cloud database storage.</p>
+            <div class="tag-cloud">
+              <span class="tech-tag">Node.js Basics</span>
+              <span class="tech-tag">Python Basics</span>
+              <span class="tech-tag">Supabase</span>
+              <span class="tech-tag">Firebase</span>
+              <span class="tech-tag">REST APIs</span>
+            </div>
+          </div>
+
+          <div class="card skill-card">
+            <div class="skill-head">
+              <i class="fa-solid fa-wand-magic-sparkles"></i>
+              <h3>Tools &amp; Workflow</h3>
+            </div>
+            <p>Deploying static and full-stack web projects with version control and modern AI-assisted development tools.</p>
+            <div class="tag-cloud">
+              <span class="tech-tag">Git &amp; GitHub</span>
+              <span class="tech-tag">GitHub Pages</span>
+              <span class="tech-tag">Netlify</span>
+              <span class="tech-tag">VS Code</span>
+              <span class="tech-tag">CapCut</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section (Title-Only Clean SaaS Cards — No Screenshots) -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">PORTFOLIO WORK</span>
+          <h2>Featured Projects 🚀</h2>
+          <p class="section-sub">Clean, title-focused showcase of live web applications built and deployed by Rana Hassnain.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="project-badge">Live on GitHub Pages</span>
+              <span class="project-num">01</span>
+            </div>
+            <h3 class="project-title">Al-Quran &amp; Al-Hadith — Islamic Portal</h3>
+            <p class="project-desc">
+              A complete Islamic daily dashboard featuring Hijri &amp; Gregorian calendar adjustment, prayer times, Quran Majeed, Hadith Library, and Duas &amp; Azkar with Light/Dark mode support.
+            </p>
+            <div class="project-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>Islamic Utility</span>
+            </div>
+            <div class="project-links">
+              <a href="https://rhassnain353-afk.github.io/Islamic/" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                <span>Open Live Project</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="project-badge">Live on Netlify</span>
+              <span class="project-num">02</span>
+            </div>
+            <h3 class="project-title">My Private Diary — Personal Contact &amp; Memory Vault</h3>
+            <p class="project-desc">
+              A private personal space and memory vault web application with locked individual pages, contact management, instant search, and organized personal records.
+            </p>
+            <div class="project-tags">
+              <span>Frontend UI</span>
+              <span>Local/Cloud Vault</span>
+              <span>Netlify</span>
+            </div>
+            <div class="project-links">
+              <a href="https://warm-kelpie-88d5c4.netlify.app/?vault=c9c56535-620a-4d20-b57b-eff16c476425" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                <span>Open Live Project</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="project-badge">Personal Space App</span>
+              <span class="project-num">03</span>
+            </div>
+            <h3 class="project-title">CloudVault — Personal Cloud Storage Dashboard</h3>
+            <p class="project-desc">
+              A modern SaaS-inspired personal cloud storage dashboard designed to organize notes, images, videos, and pinned files with drag-and-drop upload and search functionality.
+            </p>
+            <div class="project-tags">
+              <span>SaaS UI</span>
+              <span>Supabase</span>
+              <span>JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/rhassnain353-afk" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+                <i class="fa-brands fa-github"></i>
+                <span>View on GitHub</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">GET IN TOUCH</span>
+          <h2>Contact &amp; Social Profiles 📬</h2>
+        </div>
+
+        <div class="card contact-info-card">
+          <div class="contact-header-row">
+            <div>
+              <h3>Let's Connect!</h3>
+              <p>Have a question, project idea, or want to collaborate? Reach out via Gmail or connect through any of my social profiles below.</p>
+            </div>
+            <a href="mailto:rhasnain353@gmail.com" class="btn btn-primary">
+              <i class="fa-solid fa-envelope"></i>
+              <span>Send an Email</span>
+            </a>
+          </div>
+
+          <div class="contact-methods">
+            <a href="mailto:rhasnain353@gmail.com" class="contact-row">
+              <div class="c-icon blue"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <span class="c-label">Gmail</span>
+                <strong>rhasnain353@gmail.com</strong>
+              </div>
+            </a>
+
+            <a href="https://github.com/rhassnain353-afk" target="_blank" rel="noopener" class="contact-row">
+              <div class="c-icon dark"><i class="fa-brands fa-github"></i></div>
+              <div>
+                <span class="c-label">GitHub</span>
+                <strong>github.com/rhassnain353-afk</strong>
+              </div>
+            </a>
+
+            <a href="https://www.linkedin.com/in/hassnain-raza-381196431" target="_blank" rel="noopener" class="contact-row">
+              <div class="c-icon blue"><i class="fa-brands fa-linkedin"></i></div>
+              <div>
+                <span class="c-label">LinkedIn</span>
+                <strong>Hassnain Raza</strong>
+              </div>
+            </a>
+
+            <a href="https://www.tiktok.com/@rana.hassnain5857" target="_blank" rel="noopener" class="contact-row">
+              <div class="c-icon dark"><i class="fa-brands fa-tiktok"></i></div>
+              <div>
+                <span class="c-label">TikTok</span>
+                <strong>@rana.hassnain5857</strong>
+              </div>
+            </a>
+
+            <a href="https://www.facebook.com/profile.php?id=61583813192636" target="_blank" rel="noopener" class="contact-row">
+              <div class="c-icon blue"><i class="fa-brands fa-facebook"></i></div>
+              <div>
+                <span class="c-label">Facebook</span>
+                <strong>Rana Hassnain</strong>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="currentYear">2026</span> <strong>Rana Hassnain</strong>. All rights reserved. Built with ❤️ in Pakistan 🇵🇰.</p>
+      <a href="#home" class="back-top">Back to top <i class="fa-solid fa-arrow-up"></i></a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
