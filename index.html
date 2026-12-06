@@ -1,520 +1,100 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Rana Hassnain — Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
-  <link rel="stylesheet" href="styles.css" />
-  <!-- Google tag (gtag.js) -->
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071321"><meta name="description" content="Rana Hassnain — aspiring AI and web development learner.">
+<title>Rana Hassnain | Portfolio</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%232454d6%22/%3E%3Ctext x=%2232%22 y=%2242%22 font-size=%2230%22 font-family=%22Georgia%22 font-weight=%22bold%22 text-anchor=%22middle%22 fill=%22white%22%3ERH%3C/text%3E%3C/svg%3E">
+<style>
+:root{--bg:#061521;--panel:#102536;--panel2:#0c2030;--text:#f4f6ff;--muted:#aab8ca;--line:#263e53;--purple:#a88cff;--blue:#5c9dff;--glow:rgba(119,93,255,.22);--shadow:0 14px 38px rgba(0,0,0,.22)}
+[data-theme="light"]{--bg:#ffffff;--panel:#ffffff;--panel2:#f7f9fc;--text:#172033;--muted:#5b6472;--line:#e0e5ec;--purple:#2454d6;--blue:#2454d6;--glow:rgba(36,84,214,.12);--shadow:0 12px 30px rgba(20,35,65,.07)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:"Times New Roman",Times,serif;line-height:1.65;transition:background .25s,color .25s}a{color:inherit;text-decoration:none}button{font:inherit}.top-brand{min-height:118px;display:grid;place-items:center;padding:26px 16px 22px;background:radial-gradient(ellipse at 50% 100%,rgba(27,95,170,.19),transparent 58%),#030615}.brand-pill{border:1px solid var(--purple);border-radius:999px;padding:8px 24px;color:#fff;font-size:clamp(18px,3vw,28px);font-weight:800;letter-spacing:.2px;box-shadow:0 0 18px var(--glow);background:rgba(14,13,38,.65)}.site-header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--panel) 92%,transparent);backdrop-filter:blur(14px);border-top:3px solid var(--purple);border-bottom:1px solid var(--line);box-shadow:0 8px 24px rgba(0,0,0,.12)}.nav-wrap{max-width:1180px;margin:auto;min-height:58px;padding:8px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}.identity{display:flex;align-items:center;gap:10px;font-weight:750;white-space:nowrap}.monogram{width:30px;height:30px;display:grid;place-items:center;border-radius:9px;background:linear-gradient(135deg,#253a65,#7654b8);color:white;font-size:12px}.nav-right{display:flex;align-items:center;gap:8px}.nav-links{display:flex;align-items:center;gap:5px}.nav-links a,.theme-btn,.menu-btn{border:0;background:transparent;color:var(--muted);padding:9px 12px;border-radius:9px;font-size:13px;cursor:pointer;transition:.2s}.nav-links a:hover,.nav-links a.active{background:rgba(137,105,255,.16);color:var(--text)}.nav-links a.contact-link{background:#b6a0ff;color:#17102c;font-weight:700}.theme-btn,.menu-btn{border:1px solid var(--line);color:var(--text);font-size:17px;padding:6px 10px}.menu-btn{display:none}.container{width:min(1120px,calc(100% - 40px));margin:auto}.hero{border-bottom:3px solid var(--purple);background:radial-gradient(ellipse at 78% 45%,rgba(65,74,180,.13),transparent 35%),var(--bg);padding:52px 0 44px}.hero-grid{display:grid;grid-template-columns:1.4fr .8fr;align-items:center;gap:50px}.eyebrow{display:inline-flex;align-items:center;gap:8px;border:1px solid #31534f;border-radius:30px;padding:5px 13px;color:#b9f4d7;background:rgba(34,130,100,.1);font-size:11px;font-weight:800;letter-spacing:.7px}.dot{width:7px;height:7px;background:#58d5a2;border-radius:50%;box-shadow:0 0 9px #58d5a2}.hello{margin:17px 0 2px;color:var(--muted);font-size:12px;font-weight:800;letter-spacing:1.3px}.hero h1{font-size:clamp(36px,6vw,58px);line-height:1.1;margin:0 0 12px;letter-spacing:-1.8px}.gradient{background:linear-gradient(90deg,#fff 15%,#b69aff 70%,#76b8ff);background-clip:text;-webkit-background-clip:text;color:transparent}.subtitle{display:inline-block;color:#fff;background:linear-gradient(90deg,#2455a7,#354ba4);padding:3px 9px;border-radius:3px;font-size:16px;margin:0 0 15px}.hero-copy{max-width:660px;color:var(--muted);font-size:14px;margin:0 0 22px}.actions{display:flex;gap:10px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--line);padding:10px 16px;border-radius:9px;font-size:13px;font-weight:700;cursor:pointer;transition:transform .2s,box-shadow .2s}.btn:hover{transform:translateY(-2px);box-shadow:0 8px 22px var(--glow)}.btn-primary{background:#b7a2ff;color:#17102b;border-color:#b7a2ff}.btn-secondary{background:var(--panel);color:var(--text)}.profile-placeholder{width:min(100%,290px);aspect-ratio:1/1.05;margin-left:auto;border:2px solid #3d4f83;border-radius:24px;background:linear-gradient(145deg,rgba(80,100,180,.15),rgba(11,31,47,.9));box-shadow:0 0 28px var(--glow);display:grid;place-items:center;text-align:center;padding:22px;color:var(--muted)}.placeholder-icon{font-size:42px;opacity:.8}.profile-placeholder strong{display:block;color:var(--text);font-size:14px}.profile-placeholder small{font-size:11px}.image-note{text-align:center;color:var(--muted);font-size:11px;margin-top:9px}.section{padding:66px 0;border-bottom:1px solid var(--line)}.section-heading{text-align:center;margin:0 auto 28px}.section-heading .kicker{color:var(--purple);font-size:10px;font-weight:800;letter-spacing:1.5px}.section-heading h2{font-size:clamp(25px,4vw,34px);margin:3px 0 5px;line-height:1.2}.section-heading p{color:var(--muted);font-size:13px;margin:8px auto 0;max-width:650px}.two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px}.card{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:23px;box-shadow:var(--shadow)}.card h3{font-size:17px;margin:0 0 13px}.card p{color:var(--muted);font-size:13px;margin:0}.intro-card{min-height:220px}.intro-card .bigline{font-size:23px;font-weight:800;line-height:1.3;margin-bottom:14px}.quick-links{display:grid;gap:10px}.quick-links a{display:flex;justify-content:space-between;align-items:center;padding:15px 16px;border:1px solid var(--line);border-radius:11px;background:var(--panel2);font-size:13px;font-weight:650;transition:.2s}.quick-links a:hover{border-color:var(--purple);transform:translateX(3px)}.education-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.edu-card{position:relative;overflow:hidden}.result-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}.result-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:8px 12px;border:1px solid var(--line);border-radius:9px;font-size:12px;font-weight:700;transition:.2s}.result-btn:hover{transform:translateY(-2px);border-color:var(--purple);box-shadow:0 6px 16px var(--glow)}.result-open{background:var(--panel2);color:var(--text)}.result-download{background:#b7a2ff;color:#17102b;border-color:#b7a2ff}.number{display:inline-grid;place-items:center;width:29px;height:29px;border-radius:9px;background:rgba(151,120,255,.16);color:var(--purple);font-weight:800;font-size:12px;margin-bottom:10px}.tag{display:inline-block;border:1px solid var(--line);color:var(--muted);padding:3px 9px;border-radius:20px;font-size:10px;margin-top:12px}.result-placeholder{margin-top:18px;min-height:170px;border:1px dashed #65749a;border-radius:13px;background:linear-gradient(135deg,rgba(92,120,190,.1),rgba(133,95,205,.08));display:grid;place-items:center;text-align:center;padding:20px;color:var(--muted)}.result-placeholder strong{color:var(--text);display:block;font-size:13px}.result-placeholder span{font-size:11px}.result-image{display:block;width:100%;max-height:520px;object-fit:contain;border:1px solid var(--line);border-radius:14px;background:var(--panel);padding:8px;margin-top:18px;box-shadow:var(--shadow)}.profile-photo{display:block;width:min(100%,330px);aspect-ratio:4/5;object-fit:cover;margin-left:auto;border:2px solid var(--line);border-radius:24px;box-shadow:0 12px 35px var(--glow)}.skills-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:18px}.skill{margin:16px 0 19px}.skill-top{display:flex;justify-content:space-between;font-size:13px;font-weight:700}.track{height:8px;border-radius:20px;background:#23374a;overflow:hidden;margin:8px 0 5px}.fill{height:100%;border-radius:20px;background:linear-gradient(90deg,#8496ff,#bd9bff);box-shadow:0 0 12px rgba(156,132,255,.3)}.skill small{font-size:10px;color:var(--muted)}.interest-grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}.interest{min-height:100px;border:1px solid var(--line);border-radius:13px;padding:15px;background:var(--panel2)}.interest .emoji{font-size:19px}.interest strong{display:block;font-size:13px;margin:5px 0}.interest small{font-size:10px;color:var(--muted)}.project-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.project-card{min-height:230px;display:flex;flex-direction:column}.project-preview{height:94px;border-radius:11px;border:1px solid var(--line);background:linear-gradient(135deg,#0b263a,#1d234b);display:grid;place-items:center;color:#b9a6ff;font-size:25px;margin-bottom:16px}.project-card h3{margin-bottom:7px}.project-card p{flex:1}.project-bottom{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:18px}.status{font-size:10px;color:#9ce4c1;border:1px solid rgba(80,190,140,.35);border-radius:20px;padding:4px 9px}.project-unavailable{font-size:11px;color:var(--muted)}.contact-card{max-width:690px;margin:auto;text-align:center}.contact-card h3{font-size:19px}.contact-item{margin:15px 0}.contact-item label{display:block;font-size:11px;color:var(--muted);font-weight:700}.contact-item a{color:#bba7ff;font-size:13px;font-weight:650}.socials{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:20px}.social-chip{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);border-radius:20px;padding:7px 12px;color:var(--muted);font-size:11px;transition:.2s}.social-chip:hover{border-color:var(--purple);color:var(--text);transform:translateY(-2px)}.social-chip svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.social-chip svg path:nth-child(1){fill:none}.social-chip.unavailable{opacity:.65;cursor:default}.project-open{font-size:11px;font-weight:750;color:var(--purple);border:1px solid var(--line);border-radius:8px;padding:6px 10px}.project-open:hover{border-color:var(--purple);background:var(--glow)}.learning-note{margin-top:26px;border-left:3px solid var(--purple);background:var(--panel);border-radius:10px;padding:16px 19px}.learning-note strong{font-size:12px}.learning-note p{color:var(--muted);font-size:11px;margin:5px 0 0}.footer{padding:20px 0 25px;color:var(--muted);font-size:11px}.footer-row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.link-bio{color:#bba7ff}.to-top{position:fixed;right:18px;bottom:18px;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:var(--text);cursor:pointer;box-shadow:var(--shadow);display:none}.to-top.show{display:block}.mobile-menu{display:none}
+@media(max-width:900px){.education-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.top-brand{min-height:95px}.nav-wrap{padding:8px 15px}.menu-btn{display:block}.nav-links{display:none;position:absolute;top:100%;left:0;right:0;padding:10px 15px 15px;background:var(--panel);border-bottom:1px solid var(--line);box-shadow:var(--shadow);flex-direction:column;align-items:stretch}.nav-links.open{display:flex}.nav-links a{text-align:center}.hero{padding:38px 0}.hero-grid{grid-template-columns:1fr;gap:28px}.profile-placeholder{margin:auto;width:min(75%,250px);grid-row:1}.hero-content{text-align:center}.hero-copy{margin-left:auto;margin-right:auto}.actions{justify-content:center}.two-col,.education-grid,.skills-grid,.project-grid{grid-template-columns:1fr}.section{padding:50px 0}.container{width:min(100% - 30px,600px)}.card{padding:19px}.footer-row{justify-content:center;text-align:center}}
+@media(max-width:390px){.identity{font-size:12px}.brand-pill{font-size:18px}.interest-grid{grid-template-columns:1fr}.subtitle{font-size:14px}.actions .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+@media print{.top-brand,.site-header,.actions,.to-top,.socials{display:none!important}body{background:#fff;color:#111}.section,.hero{background:#fff;color:#111;border-color:#bbb;padding:24px 0}.card,.learning-note{background:#fff;color:#111;box-shadow:none;border:1px solid #ccc}.card p,.section-heading p,.learning-note p{color:#444}.profile-placeholder,.result-placeholder{display:none}.container{width:100%}}
+
+/* Added cinematic effects inspired by the reference video */
+body::before,body::after{content:"";position:fixed;z-index:-1;pointer-events:none;border-radius:50%;filter:blur(65px);opacity:.22;animation:ambientFloat 14s ease-in-out infinite alternate}
+body::before{width:260px;height:260px;left:-100px;top:18%;background:#6547ff}
+body::after{width:300px;height:300px;right:-140px;bottom:8%;background:#087fcb;animation-delay:-6s}
+@keyframes ambientFloat{from{transform:translate3d(0,-20px,0) scale(.9)}to{transform:translate3d(35px,35px,0) scale(1.18)}}
+.top-brand{position:relative;overflow:hidden}
+.top-brand:before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 20%,rgba(157,130,255,.13),transparent 75%);transform:translateX(-100%);animation:brandSweep 7s ease-in-out infinite}
+@keyframes brandSweep{0%,35%{transform:translateX(-100%)}75%,100%{transform:translateX(100%)}}
+.brand-pill{position:relative;animation:softGlow 3s ease-in-out infinite alternate}
+@keyframes softGlow{to{box-shadow:0 0 28px rgba(153,119,255,.4),0 0 55px rgba(77,139,255,.12)}}
+.verse-banner{position:relative;overflow:hidden;margin:0 auto;padding:27px 18px 24px;text-align:center;background:linear-gradient(120deg,rgba(79,56,151,.22),rgba(10,39,65,.72));border-bottom:1px solid var(--line);border-top:1px solid rgba(168,140,255,.35)}
+.verse-banner:after{content:"";position:absolute;left:-30%;top:0;width:30%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.07),transparent);transform:skewX(-20deg);animation:verseShine 8s ease-in-out infinite}
+@keyframes verseShine{0%,55%{left:-35%}100%{left:120%}}
+.verse-arabic{font-family:"Noto Naskh Arabic","Amiri","Traditional Arabic",serif;font-size:clamp(27px,5vw,42px);font-weight:700;line-height:1.8;color:#f2eaff;text-shadow:0 0 18px rgba(168,140,255,.35);direction:rtl}
+.verse-translation{font-size:14px;color:var(--muted);margin:7px auto 0}
+.hero{position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;width:340px;height:340px;right:-120px;top:-120px;border-radius:50%;background:rgba(100,90,255,.12);filter:blur(45px);pointer-events:none}
+.section{position:relative}
+.section-heading h2{ text-shadow:0 0 24px rgba(135,111,255,.12)}
+.card,.project-card,.interest,.quick-links a{transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease}
+.card:hover{border-color:rgba(168,140,255,.55);box-shadow:0 18px 45px rgba(36,22,90,.2)}
+.project-preview{position:relative;overflow:hidden}
+.project-preview:after{content:"";position:absolute;inset:-80% -30%;background:linear-gradient(110deg,transparent 42%,rgba(255,255,255,.14) 50%,transparent 58%);transform:translateX(-70%);transition:transform .7s}
+.project-card:hover .project-preview:after{transform:translateX(70%)}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.reveal.is-visible{opacity:1;transform:translateY(0)}
+.welcome-screen{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;text-align:center;padding:24px;background:radial-gradient(ellipse at 25% 20%,rgba(113,70,255,.72),transparent 45%),radial-gradient(ellipse at 85% 85%,rgba(0,156,220,.55),transparent 48%),linear-gradient(145deg,#050617,#071b35);transition:opacity .8s ease,visibility .8s ease}
+.welcome-screen:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 38px,rgba(255,255,255,.045) 39px 40px)}
+.welcome-screen.hide{opacity:0;visibility:hidden}
+.welcome-content{position:relative;animation:welcomeIn 1s cubic-bezier(.2,.8,.2,1) both}
+.welcome-content h2{font-size:clamp(26px,6vw,44px);line-height:1.25;color:#fff;text-shadow:0 3px 15px #000;margin:0 0 25px}
+.welcome-name{display:inline-block;border:1px solid #a88cff;border-radius:30px;padding:8px 22px;background:rgba(5,8,27,.7);color:#fff;font-weight:800;box-shadow:0 0 22px rgba(168,140,255,.3)}
+@keyframes welcomeIn{from{opacity:0;transform:translateY(22px) scale(.97)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){body:before,body:after,.brand-pill,.top-brand:before,.verse-banner:after,.welcome-content{animation:none!important}.reveal{opacity:1;transform:none;transition:none}}
+
+</style>
+<!-- Google Analytics 4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Z0TRRWX6RB"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'G-Z0TRRWX6RB');
 </script>
 </head>
 <body>
-  <!-- Top SaaS Navbar -->
-  <header class="navbar">
-    <div class="container nav-inner">
-      <a href="#home" class="brand">
-        <span class="brand-badge">RH</span>
-        <span class="brand-text">Rana Hassnain<span class="dot">.</span></span>
-      </a>
+<div class="welcome-screen" id="welcomeScreen" aria-label="Welcome">
+<div class="welcome-content"><h2>Welcome to My<br>Portfolio Website 💻</h2><span class="welcome-name">Rana Hassnain</span></div>
+</div>
 
-      <nav class="nav-links" id="navLinks">
-        <a href="#about">About</a>
-        <a href="#identity">Identity &amp; Interests</a>
-        <a href="#education">Education</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-      </nav>
+<div class="top-brand"><div class="brand-pill">Rana Hassnain | Portfolio</div></div>
+<header class="site-header"><div class="nav-wrap"><a class="identity" href="#home" aria-label="Rana Hassnain home"><span class="monogram">RH</span><span>Rana Hassnain</span></a><div class="nav-right"><nav class="nav-links" id="navLinks" aria-label="Main navigation"><a href="#home" class="active">Home</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact" class="contact-link">Contact ↗</a></nav><button class="theme-btn" id="themeToggle" aria-label="Toggle light and dark theme" title="Toggle theme">☼</button><button class="menu-btn" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button></div></div></header>
+<main>
+<section class="verse-banner" aria-label="Quran verse Aal-e-Imran 3:26">
+<div class="verse-arabic" lang="ar" dir="rtl">وَتُعِزُّ مَن تَشَاءُ وَتُذِلُّ مَن تَشَاءُ</div>
+<p class="verse-translation" lang="ur">ترجمہ: اور تُو جسے چاہے عزت دیتا ہے اور جسے چاہے ذلت دیتا ہے۔</p>
+</section>
+<section class="hero reveal" id="home"><div class="container hero-grid"><div class="hero-content"><div class="eyebrow"><span class="dot"></span> LEARNING · BUILDING · GROWING</div><p class="hello">HELLO, I'M</p><h1>Rana <span class="gradient">Hassnain</span></h1><p class="subtitle">Aspiring AI &amp; Web Development Learner</p><p class="hero-copy">I'm learning Python, HTML and CSS, and exploring how AI can help me build websites, create songs and generate creative pictures. These are ongoing learning projects.</p><div class="actions"><button class="btn btn-primary" id="cvButton">Download Complete CV (PDF) ↓</button><a class="btn btn-secondary" href="#contact">Contact me ↗</a></div></div><div><img class="profile-photo" src="profile2.png" alt="Rana Hassnain profile photograph"><div class="image-note">A little about me — one project at a time</div></div></div></section>
+<section class="section reveal" id="about"><div class="container"><div class="section-heading"><div class="kicker">A LITTLE INTRODUCTION</div><h2>Learn with <span class="gradient">purpose.</span> Build with curiosity.</h2><p>Exploring technology, learning new skills and turning ideas into small projects.</p></div><div class="two-col"><article class="card intro-card"><div class="bigline">Exploring technology with AI</div><p>I'm interested in technology and the ways artificial intelligence can support creativity and useful digital ideas. I'm learning step by step, practising and building my understanding through projects.</p></article><div class="quick-links"><a href="#education"><span>Education &amp; qualifications</span><span>→</span></a><a href="#skills"><span>Skills &amp; interests</span><span>→</span></a><a href="#projects"><span>Projects</span><span>→</span></a></div></div></div></section>
+<section class="section reveal" id="education"><div class="container"><div class="section-heading"><div class="kicker">MY LEARNING PATH</div><h2>Education &amp; <span class="gradient">qualifications</span></h2><p>My academic journey and the learning experiences behind it.</p></div><div class="education-grid"><article class="card edu-card"><span class="number">01</span><h3>Primary &amp; Middle Education</h3><p>Studied up to Grade 8 at Pilot Public School, Chowk Sarwar Shaheed.</p><span class="tag">Completed</span></article><article class="card edu-card"><span class="number">02</span><h3>Matriculation</h3><p>Completed Matriculation from Misali, Chowk Sarwar Shaheed.</p><span class="tag">Completed</span><div class="result-actions"><a class="result-btn result-open" href="result.png" target="_blank" rel="noopener noreferrer">↗ Open Result</a><a class="result-btn result-download" href="result.png" download="Rana-Hassnain-Matriculation-Result.png">↓ Download / Save</a></div></article><article class="card edu-card"><span class="number">03</span><h3>Intermediate — ICS</h3><p>Currently studying Intermediate in Computer Science (ICS) at Superior College, Chowk Sarwar Shaheed.</p><span class="tag">Ongoing</span></article></div></div></section>
+<section class="section reveal" id="skills"><div class="container"><div class="section-heading"><div class="kicker">WHAT I'M LEARNING</div><h2>Skills &amp; <span class="gradient">interests</span></h2><p>These skills and creative interests are part of my ongoing learning journey.</p></div><div class="skills-grid"><article class="card"><h3>Technical skills</h3><div class="skill"><div class="skill-top"><span>Python</span><span>65%</span></div><div class="track"><div class="fill" style="width:65%"></div></div><small>Learning</small></div><div class="skill"><div class="skill-top"><span>HTML</span><span>90%</span></div><div class="track"><div class="fill" style="width:90%"></div></div><small>Learning</small></div><div class="skill"><div class="skill-top"><span>CSS</span><span>20%</span></div><div class="track"><div class="fill" style="width:20%"></div></div><small>Learning</small></div><div class="skill"><div class="skill-top"><span>AI Website Creation</span><span>20%</span></div><div class="track"><div class="fill" style="width:20%"></div></div><small>Learning</small></div></article><article class="card"><h3>AI &amp; creative interests</h3><div class="interest-grid"><div class="interest"><span class="emoji">🎵</span><strong>AI Song Creation</strong><small>Learning</small></div><div class="interest"><span class="emoji">🖼️</span><strong>AI Picture Creation</strong><small>Learning</small></div><div class="interest"><span class="emoji">✨</span><strong>Creative AI Tools</strong><small>Learning</small></div></div></article></div></div></section>
+<section class="section reveal" id="projects"><div class="container"><div class="section-heading"><div class="kicker">THINGS I'VE BEEN EXPLORING</div><h2>Projects &amp; <span class="gradient">experiments</span></h2><p>Small projects that help me practise, experiment and improve.</p></div><div class="project-grid"><article class="card project-card"><div class="project-preview">☪</div><h3>Quran &amp; Hadith Website</h3><p>A learning project focused on presenting Quran and Hadith content through a simple website.</p><div class="project-bottom"><span class="status">Learning project</span><a class="project-open" href="https://rhassnain353-afk.github.io/Islamic/" target="_blank" rel="noopener noreferrer">Open Project ↗</a></div></article><article class="card project-card"><div class="project-preview">▤</div><h3>My Private Diary</h3><p>A personal diary website experiment for writing and keeping private notes.</p><div class="project-bottom"><span class="status">Learning project</span><a class="project-open" href="https://warm-kelpie-88d5c4.netlify.app/?vaulr=c9c56535-620a-4d20-b57b-eff16c476425" target="_blank" rel="noopener noreferrer">Open Project ↗</a></div></article></div></div></section>
+<section class="section reveal" id="contact"><div class="container"><div class="section-heading"><div class="kicker">GET IN TOUCH</div><h2>Let's <span class="gradient">connect</span></h2><p>For learning, collaboration and project discussions.</p></div><article class="card contact-card"><div class="kicker">CONTACT DETAILS</div><h3>Let's stay connected</h3><div class="contact-item"><label>Email</label><a href="mailto:rhassnain353@gmail.com"><span class="icon">✉</span> rhassnain353@gmail.com</a></div><div class="contact-item"><label>Location</label><span>Pakistan</span></div><div class="socials" aria-label="Contact and social media links">
+<a class="social-chip" href="https://github.com/rhassnain353-afk" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.7c3-.3 6.1-1.5 6.1-6.7a5.2 5.2 0 0 0-1.4-3.6 4.8 4.8 0 0 0-.1-3.6s-1.2-.4-3.8 1.4a13 13 0 0 0-6.9 0C5.4 1.1 4.2 1.5 4.2 1.5a4.8 4.8 0 0 0-.1 3.6 5.2 5.2 0 0 0-1.4 3.6c0 5.2 3.1 6.4 6.1 6.7a3.4 3.4 0 0 0-.9 2.7V22"/></svg>GitHub</a>
+<a class="social-chip" href="https://www.linkedin.com/in/hassnain-raza-381196431/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v11M4 4v.1M9 20v-6.2c0-2.2 1.2-3.5 3.1-3.5s3 1.3 3 3.5V20M9 10v10M2 9h4M2 20h4M15 13.5c0-2.3 1.3-3.5 3.2-3.5S21 11.3 21 13.5V20h-3v-6.2"/></svg>LinkedIn</a>
+<a class="social-chip" href="https://www.tiktok.com/@rana.hassnain5857" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v11.2a4.2 4.2 0 1 1-4-4.2M14 3c.5 3 2.4 4.8 5.5 5"/></svg>TikTok</a>
+<a class="social-chip" href="https://www.facebook.com/profile.php?id=615383131926360" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 21v-8h3l.5-4H14V7c0-1.2.4-2 2-2h2V1.5c-.8-.1-1.8-.2-3-.2-3 0-5 1.8-5 5.2V9H7v4h3v8z"/></svg>Facebook</a>
 
-      <div class="nav-actions">
-        <button class="btn btn-outline btn-sm" id="copyEmailBtn" title="Copy Gmail">
-          <i class="fa-regular fa-copy"></i>
-          <span>rhasnain353@gmail.com</span>
-        </button>
-        <a href="mailto:rhasnain353@gmail.com" class="btn btn-primary btn-sm">
-          <i class="fa-regular fa-envelope"></i>
-          <span>Email Me</span>
-        </a>
-        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
-          <i class="fa-solid fa-bars"></i>
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <main>
-    <!-- Hero Section -->
-    <section id="home" class="hero-section">
-      <div class="container hero-grid">
-        <div class="hero-content">
-          <div class="eyebrow">
-            <span class="status-dot"></span>
-            <span>ICS STUDENT &amp; WEB DEVELOPER • PAKISTAN 🇵🇰</span>
-          </div>
-          <h1>Hi, I'm <span class="highlight">Rana Hassnain</span><span class="dot">.</span></h1>
-          <p class="hero-title">💻 Frontend Developer • ⚙️ Backend &amp; Database Learner • 🚀 AI-Assisted Web Builder</p>
-          <p class="hero-desc">
-            Passionate 11th-grade ICS student from Pakistan, building clean, responsive, and practical web applications while continuously exploring new technologies and real-world software solutions. ✨
-          </p>
-
-          <div class="hero-cta-row">
-            <a href="#projects" class="btn btn-primary">
-              <i class="fa-solid fa-layer-group"></i>
-              <span>Explore Projects</span>
-            </a>
-            <a href="#education" class="btn btn-outline">
-              <i class="fa-solid fa-graduation-cap"></i>
-              <span>Education</span>
-            </a>
-            <button class="btn btn-outline" onclick="window.print()">
-              <i class="fa-solid fa-download"></i>
-              <span>Save CV / PDF</span>
-            </button>
-          </div>
-
-          <!-- Radial Fan-Out Interactive Share Widget -->
-          <div class="share-widget-wrapper">
-            <span class="share-label">Quick Connect &amp; Share Profile:</span>
-            <div class="radial-share" id="radialShare">
-              <button class="radial-trigger" id="radialTrigger" aria-expanded="false" aria-label="Share Profile">
-                <span class="trigger-text">SHARE</span>
-                <i class="fa-solid fa-xmark trigger-close"></i>
-              </button>
-              <span class="radial-hint" id="radialHint">Pick a channel</span>
-
-              <div class="radial-items" id="radialItems">
-                <a href="https://github.com/rhassnain353-afk" target="_blank" rel="noopener" class="radial-item item-1" title="GitHub">
-                  <i class="fa-brands fa-github"></i>
-                </a>
-                <a href="https://www.linkedin.com/in/hassnain-raza-381196431" target="_blank" rel="noopener" class="radial-item item-2" title="LinkedIn">
-                  <i class="fa-brands fa-linkedin-in"></i>
-                </a>
-                <a href="https://www.tiktok.com/@rana.hassnain5857" target="_blank" rel="noopener" class="radial-item item-3" title="TikTok">
-                  <i class="fa-brands fa-tiktok"></i>
-                </a>
-                <a href="mailto:rhasnain353@gmail.com" class="radial-item item-4" title="Gmail">
-                  <i class="fa-regular fa-envelope"></i>
-                </a>
-                <button type="button" class="radial-item item-5" id="radialCopyBtn" title="Copy Portfolio Link">
-                  <i class="fa-solid fa-link"></i>
-                </button>
-              </div>
-
-              <div class="copy-toast" id="copyToast">
-                <span class="spinner" id="toastSpinner"></span>
-                <i class="fa-solid fa-circle-check check-icon" id="toastCheck"></i>
-                <span id="toastText">Copying...</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Primary Profile Card (profile1.png) -->
-        <div class="hero-card-col">
-          <div class="profile-card main-profile-card">
-            <div class="profile-img-frame">
-              <img src="profile1.png" alt="Rana Hassnain" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-              <div class="img-fallback">
-                <i class="fa-solid fa-user-astronaut"></i>
-                <span>Place <strong>profile1.png</strong> in folder</span>
-              </div>
-            </div>
-            <div class="profile-card-footer">
-              <div>
-                <h3>Rana Hassnain</h3>
-                <p>Punjab, Pakistan 🇵🇰</p>
-              </div>
-              <span class="age-pill" id="liveAgeBadge">17 Years Old</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Stats Strip -->
-    <section class="stats-strip">
-      <div class="container stats-grid">
-        <div class="stat-box">
-          <span class="stat-num">04 Feb 2009</span>
-          <span class="stat-lbl">Date of Birth 🎂</span>
-        </div>
-        <div class="stat-box">
-          <span class="stat-num">ICS (11th)</span>
-          <span class="stat-lbl">Computer Science Student 🎓</span>
-        </div>
-        <div class="stat-box">
-          <span class="stat-num">973 Marks</span>
-          <span class="stat-lbl">Matriculation Score 🏆</span>
-        </div>
-        <div class="stat-box">
-          <span class="stat-num">3+ Live Apps</span>
-          <span class="stat-lbl">Deployed Web Projects 🌐</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- About & Secondary Photo Section (profile2.png) -->
-    <section id="about" class="section">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">ABOUT ME</span>
-          <h2>Who I Am &amp; What Drives Me 🌟</h2>
-        </div>
-
-        <div class="about-grid">
-          <div class="about-photo-card">
-            <div class="profile-img-frame secondary-frame">
-              <img src="profile2.png" alt="Rana Hassnain Casual" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-              <div class="img-fallback">
-                <i class="fa-solid fa-camera-retro"></i>
-                <span>Place <strong>profile2.png</strong> in folder</span>
-              </div>
-            </div>
-            <div class="about-photo-caption">
-              <span><i class="fa-solid fa-location-dot"></i> Punjab, Pakistan</span>
-              <span><i class="fa-solid fa-mosque"></i> Islam</span>
-            </div>
-          </div>
-
-          <div class="card about-content-card">
-            <h3>Hello! I'm Rana Hassnain 👋</h3>
-            <p>
-              I am a young, self-driven web developer and <strong>ICS (Intermediate in Computer Science)</strong> student from <strong>Punjab, Pakistan</strong> 🇵🇰. My journey in technology started with curiosity about how modern websites and apps work behind the scenes.
-            </p>
-            <p>
-              Today, I focus on building clean, user-friendly <strong>Frontend interfaces</strong> while actively learning <strong>Backend logic and Databases</strong> 💻⚙️. I love exploring new information, experimenting with modern AI-assisted development workflows, and turning everyday ideas into live, working web tools.
-            </p>
-            <p>
-              Beyond coding, I am a huge cricket enthusiast 🏏, a fan of <strong>Babar Azam</strong>, and love adventure &amp; survival knowledge inspired by <strong>Man vs. Wild with Bear Grylls</strong> 🧭🔥.
-            </p>
-
-            <div class="social-pill-row">
-              <a href="https://github.com/rhassnain353-afk" target="_blank" rel="noopener" class="social-pill"><i class="fa-brands fa-github"></i> GitHub</a>
-              <a href="https://www.linkedin.com/in/hassnain-raza-381196431" target="_blank" rel="noopener" class="social-pill"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
-              <a href="https://www.tiktok.com/@rana.hassnain5857" target="_blank" rel="noopener" class="social-pill"><i class="fa-brands fa-tiktok"></i> TikTok</a>
-              <a href="https://www.facebook.com/profile.php?id=61583813192636" target="_blank" rel="noopener" class="social-pill"><i class="fa-brands fa-facebook"></i> Facebook</a>
-              <a href="mailto:rhasnain353@gmail.com" class="social-pill"><i class="fa-solid fa-envelope"></i> rhasnain353@gmail.com</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Personal Identity, Region & Interests -->
-    <section id="identity" class="section section-alt">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">PERSONAL PROFILE</span>
-          <h2>Identity, Background &amp; Interests 🧭</h2>
-        </div>
-
-        <div class="info-cards-grid">
-          <div class="card info-card">
-            <div class="card-icon blue"><i class="fa-solid fa-id-card"></i></div>
-            <h3>Personal Details</h3>
-            <ul class="detail-list">
-              <li><span>Full Name:</span> <strong>Rana Hassnain</strong></li>
-              <li><span>Date of Birth:</span> <strong>4 February 2009</strong></li>
-              <li><span>Age:</span> <strong id="detailAgeText">17 Years</strong></li>
-              <li><span>Religion:</span> <strong>Islam ☪️</strong></li>
-              <li><span>Nationality:</span> <strong>Pakistani 🇵🇰</strong></li>
-            </ul>
-          </div>
-
-          <div class="card info-card">
-            <div class="card-icon emerald"><i class="fa-solid fa-map-location-dot"></i></div>
-            <h3>Region &amp; Languages</h3>
-            <ul class="detail-list">
-              <li><span>Country:</span> <strong>Pakistan 🇵🇰</strong></li>
-              <li><span>Province / Region:</span> <strong>Punjab</strong></li>
-              <li><span>Education Level:</span> <strong>ICS (Intermediate)</strong></li>
-              <li><span>Languages:</span> <strong>Urdu, English</strong></li>
-              <li><span>Availability:</span> <strong>Learning &amp; Open to Collaboration</strong></li>
-            </ul>
-          </div>
-
-          <div class="card info-card">
-            <div class="card-icon amber"><i class="fa-solid fa-compass"></i></div>
-            <h3>Interests &amp; Favorites</h3>
-            <ul class="detail-list">
-              <li><span>Core Passion:</span> <strong>Gaining New Information &amp; Tech 🔍</strong></li>
-              <li><span>Favorite Sport:</span> <strong>Cricket 🏏</strong></li>
-              <li><span>Favorite Player:</span> <strong>Babar Azam ⭐</strong></li>
-              <li><span>Favorite Show:</span> <strong>Man vs. Wild (Bear Grylls) 🏔️</strong></li>
-              <li><span>Creative Hobby:</span> <strong>Web Building &amp; AI Research</strong></li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Education Timeline -->
-    <section id="education" class="section">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">ACADEMIC JOURNEY</span>
-          <h2>Education &amp; Qualifications 🎓</h2>
-        </div>
-
-        <div class="timeline">
-          <div class="card timeline-card">
-            <div class="timeline-top">
-              <span class="badge badge-blue">Ongoing • ICS (Intermediate)</span>
-              <span class="timeline-year">2026 – Present</span>
-            </div>
-            <h3>Intermediate in Computer Science (ICS)</h3>
-            <p class="inst-name"><i class="fa-solid fa-laptop-code"></i> Computer Science, Mathematics &amp; Physics</p>
-            <p class="timeline-desc">Currently pursuing Intermediate in Computer Science (ICS) while building real-world frontend and backend web projects alongside studies.</p>
-          </div>
-
-          <div class="card timeline-card">
-            <div class="timeline-top">
-              <span class="badge badge-green">Completed • 973 Marks</span>
-              <span class="timeline-year">2024 – 2026</span>
-            </div>
-            <h3>Secondary School Certificate (Matriculation)</h3>
-            <p class="inst-name"><i class="fa-solid fa-award"></i> Score: 973 Marks • Science Group</p>
-            <p class="timeline-desc">Completed Matriculation (2024–2026) with 973 marks and strong academic focus in science and computer studies.</p>
-          </div>
-
-          <div class="card timeline-card">
-            <div class="timeline-top">
-              <span class="badge badge-gray">Completed • Middle (8th Grade)</span>
-              <span class="timeline-year">2024</span>
-            </div>
-            <h3>8th Class (Middle Education)</h3>
-            <p class="inst-name"><i class="fa-solid fa-book-open"></i> Foundational Education</p>
-            <p class="timeline-desc">Completed 8th-grade foundational education in 2024 before advancing to Matriculation.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="section section-alt">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">TECHNICAL SKILLS</span>
-          <h2>What I Build With 💻</h2>
-        </div>
-
-        <div class="skills-grid">
-          <div class="card skill-card">
-            <div class="skill-head">
-              <i class="fa-solid fa-code"></i>
-              <h3>Frontend Development</h3>
-            </div>
-            <p>Creating clean, responsive SaaS-style interfaces, smooth CSS animations, and interactive user experiences.</p>
-            <div class="tag-cloud">
-              <span class="tech-tag">HTML5</span>
-              <span class="tech-tag">CSS3</span>
-              <span class="tech-tag">JavaScript (ES6+)</span>
-              <span class="tech-tag">Responsive UI</span>
-              <span class="tech-tag">CSS Animations</span>
-            </div>
-          </div>
-
-          <div class="card skill-card">
-            <div class="skill-head">
-              <i class="fa-solid fa-server"></i>
-              <h3>Backend &amp; Databases</h3>
-            </div>
-            <p>Understanding server-side fundamentals, API integration, authentication, and cloud database storage.</p>
-            <div class="tag-cloud">
-              <span class="tech-tag">Node.js Basics</span>
-              <span class="tech-tag">Python Basics</span>
-              <span class="tech-tag">Supabase</span>
-              <span class="tech-tag">Firebase</span>
-              <span class="tech-tag">REST APIs</span>
-            </div>
-          </div>
-
-          <div class="card skill-card">
-            <div class="skill-head">
-              <i class="fa-solid fa-wand-magic-sparkles"></i>
-              <h3>Tools &amp; Workflow</h3>
-            </div>
-            <p>Deploying static and full-stack web projects with version control and modern AI-assisted development tools.</p>
-            <div class="tag-cloud">
-              <span class="tech-tag">Git &amp; GitHub</span>
-              <span class="tech-tag">GitHub Pages</span>
-              <span class="tech-tag">Netlify</span>
-              <span class="tech-tag">VS Code</span>
-              <span class="tech-tag">CapCut</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Projects Section (Title-Only Clean SaaS Cards — No Screenshots) -->
-    <section id="projects" class="section">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">PORTFOLIO WORK</span>
-          <h2>Featured Projects 🚀</h2>
-          <p class="section-sub">Clean, title-focused showcase of live web applications built and deployed by Rana Hassnain.</p>
-        </div>
-
-        <div class="projects-grid">
-          <!-- Project 1 -->
-          <article class="card project-card">
-            <div class="project-top">
-              <span class="project-badge">Live on GitHub Pages</span>
-              <span class="project-num">01</span>
-            </div>
-            <h3 class="project-title">Al-Quran &amp; Al-Hadith — Islamic Portal</h3>
-            <p class="project-desc">
-              A complete Islamic daily dashboard featuring Hijri &amp; Gregorian calendar adjustment, prayer times, Quran Majeed, Hadith Library, and Duas &amp; Azkar with Light/Dark mode support.
-            </p>
-            <div class="project-tags">
-              <span>HTML</span>
-              <span>CSS</span>
-              <span>JavaScript</span>
-              <span>Islamic Utility</span>
-            </div>
-            <div class="project-links">
-              <a href="https://rhassnain353-afk.github.io/Islamic/" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
-                <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                <span>Open Live Project</span>
-              </a>
-            </div>
-          </article>
-
-          <!-- Project 2 -->
-          <article class="card project-card">
-            <div class="project-top">
-              <span class="project-badge">Live on Netlify</span>
-              <span class="project-num">02</span>
-            </div>
-            <h3 class="project-title">My Private Diary — Personal Contact &amp; Memory Vault</h3>
-            <p class="project-desc">
-              A private personal space and memory vault web application with locked individual pages, contact management, instant search, and organized personal records.
-            </p>
-            <div class="project-tags">
-              <span>Frontend UI</span>
-              <span>Local/Cloud Vault</span>
-              <span>Netlify</span>
-            </div>
-            <div class="project-links">
-              <a href="https://warm-kelpie-88d5c4.netlify.app/?vault=c9c56535-620a-4d20-b57b-eff16c476425" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
-                <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                <span>Open Live Project</span>
-              </a>
-            </div>
-          </article>
-
-          <!-- Project 3 -->
-          <article class="card project-card">
-            <div class="project-top">
-              <span class="project-badge">Personal Space App</span>
-              <span class="project-num">03</span>
-            </div>
-            <h3 class="project-title">CloudVault — Personal Cloud Storage Dashboard</h3>
-            <p class="project-desc">
-              A modern SaaS-inspired personal cloud storage dashboard designed to organize notes, images, videos, and pinned files with drag-and-drop upload and search functionality.
-            </p>
-            <div class="project-tags">
-              <span>SaaS UI</span>
-              <span>Supabase</span>
-              <span>JavaScript</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/rhassnain353-afk" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
-                <i class="fa-brands fa-github"></i>
-                <span>View on GitHub</span>
-              </a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="section section-alt">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">GET IN TOUCH</span>
-          <h2>Contact &amp; Social Profiles 📬</h2>
-        </div>
-
-        <div class="card contact-info-card">
-          <div class="contact-header-row">
-            <div>
-              <h3>Let's Connect!</h3>
-              <p>Have a question, project idea, or want to collaborate? Reach out via Gmail or connect through any of my social profiles below.</p>
-            </div>
-            <a href="mailto:rhasnain353@gmail.com" class="btn btn-primary">
-              <i class="fa-solid fa-envelope"></i>
-              <span>Send an Email</span>
-            </a>
-          </div>
-
-          <div class="contact-methods">
-            <a href="mailto:rhasnain353@gmail.com" class="contact-row">
-              <div class="c-icon blue"><i class="fa-solid fa-envelope"></i></div>
-              <div>
-                <span class="c-label">Gmail</span>
-                <strong>rhasnain353@gmail.com</strong>
-              </div>
-            </a>
-
-            <a href="https://github.com/rhassnain353-afk" target="_blank" rel="noopener" class="contact-row">
-              <div class="c-icon dark"><i class="fa-brands fa-github"></i></div>
-              <div>
-                <span class="c-label">GitHub</span>
-                <strong>github.com/rhassnain353-afk</strong>
-              </div>
-            </a>
-
-            <a href="https://www.linkedin.com/in/hassnain-raza-381196431" target="_blank" rel="noopener" class="contact-row">
-              <div class="c-icon blue"><i class="fa-brands fa-linkedin"></i></div>
-              <div>
-                <span class="c-label">LinkedIn</span>
-                <strong>Hassnain Raza</strong>
-              </div>
-            </a>
-
-            <a href="https://www.tiktok.com/@rana.hassnain5857" target="_blank" rel="noopener" class="contact-row">
-              <div class="c-icon dark"><i class="fa-brands fa-tiktok"></i></div>
-              <div>
-                <span class="c-label">TikTok</span>
-                <strong>@rana.hassnain5857</strong>
-              </div>
-            </a>
-
-            <a href="https://www.facebook.com/profile.php?id=61583813192636" target="_blank" rel="noopener" class="contact-row">
-              <div class="c-icon blue"><i class="fa-brands fa-facebook"></i></div>
-              <div>
-                <span class="c-label">Facebook</span>
-                <strong>Rana Hassnain</strong>
-              </div>
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container footer-inner">
-      <p>© <span id="currentYear">2026</span> <strong>Rana Hassnain</strong>. All rights reserved. Built with ❤️ in Pakistan 🇵🇰.</p>
-      <a href="#home" class="back-top">Back to top <i class="fa-solid fa-arrow-up"></i></a>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
-</body>
-</html>
+</div></article></div></section>
+</main>
+<div class="container"><aside class="learning-note"><strong>Learning-stage disclaimer</strong><p>This portfolio reflects my learning journey. I am practising, experimenting and improving every day. These activities are currently for learning and skill development; they are not a claim of professional experience or guaranteed earnings.</p></aside></div>
+<footer class="footer"><div class="container footer-row"><span>© 2026 Rana Hassnain. All rights reserved.</span><span>Learning · Building · Growing <span class="link-bio">| Link in Bio</span></span></div></footer>
+<button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+<script>
+(()=>{const root=document.documentElement,themeBtn=document.getElementById('themeToggle'),menuBtn=document.getElementById('menuToggle'),nav=document.getElementById('navLinks'),toTop=document.getElementById('toTop');let saved='dark';try{saved=localStorage.getItem('rh-portfolio-theme')||'dark'}catch(e){}root.dataset.theme=saved;themeBtn.textContent=saved==='light'?'☾':'☀';themeBtn.addEventListener('click',()=>{const next=root.dataset.theme==='dark'?'light':'dark';root.dataset.theme=next;themeBtn.textContent=next==='light'?'☾':'☀';try{localStorage.setItem('rh-portfolio-theme',next)}catch(e){}});menuBtn.addEventListener('click',()=>{const open=nav.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));menuBtn.textContent=open?'✕':'☰'});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');menuBtn.textContent='☰'}));const sections=[...document.querySelectorAll('main section[id]')];const links=[...nav.querySelectorAll('a')];const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){links.forEach(link=>link.classList.toggle('active',link.getAttribute('href')==='#'+entry.target.id))}}),{rootMargin:'-35% 0px -55% 0px'});sections.forEach(section=>observer.observe(section));window.addEventListener('scroll',()=>toTop.classList.toggle('show',window.scrollY>450),{passive:true});toTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));document.getElementById('cvButton').addEventListener('click',()=>{const cv=`<!doctype html><html><head><meta charset="utf-8"><title>Rana Hassnain — CV</title><style>body{font:14px "Times New Roman",Times,serif;line-height:1.6;color:#172033;max-width:780px;margin:40px auto;padding:0 24px}h1{margin-bottom:4px;color:#392b70}h2{font-size:17px;border-bottom:1px solid #bbb;padding-bottom:5px;margin-top:24px}p,li{color:#39445a}small{color:#667}</style></head><body><h1>Rana Hassnain</h1><p>Aspiring AI &amp; Web Development Learner</p><p>Learning · Building · Growing</p><h2>Introduction</h2><p>I'm learning Python, HTML and CSS, and exploring how AI can help me build websites and create digital ideas. These are ongoing learning projects.</p><h2>Education</h2><ul><li>Primary and middle education through Grade 8 — Pilot Public School, Chowk Sarwar Shaheed.</li><li>Matriculation — completed at Misali, Chowk Sarwar Shaheed.</li><li>Intermediate (ICS) — ongoing at Superior College, Chowk Sarwar Shaheed.</li></ul><h2>Skills</h2><ul><li>Python — learning (65%)</li><li>HTML — learning (90%)</li><li>CSS — learning (20%)</li><li>AI Website Creation — learning (20%)</li></ul><h2>Projects</h2><ul><li>Quran &amp; Hadith Website — learning project (https://rhassnain353-afk.github.io/Islamic/).</li><li>My Private Diary — learning project (https://warm-kelpie-88d5c4.netlify.app/).</li></ul><h2>Interests</h2><p>AI Song Creation, AI Picture Creation and Creative AI Tools.</p><h2>Contact</h2><p>Email: rhassnain353@gmail.com<br>GitHub: github.com/rhassnain353-afk<br>LinkedIn: hassnain-raza-381196431<br>TikTok: @rana.hassnain5857<br>Facebook: profile 615383131926360<br>Location: Pakistan</p><small>Learning-stage portfolio. This CV describes current learning and projects, not professional experience.</small><script>window.onload=()=>window.print()<\/script></body></html>`;const win=window.open('','_blank');if(!win){alert('Please allow pop-ups to create your CV PDF.');return}win.document.open();win.document.write(cv);win.document.close()})
+const welcome=document.getElementById('welcomeScreen');
+if(welcome){const dismiss=()=>welcome.classList.add('hide');window.setTimeout(dismiss,2300);welcome.addEventListener('click',dismiss,{once:true});}
+const revealItems=document.querySelectorAll('.reveal');
+if('IntersectionObserver' in window){const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('is-visible');revealObserver.unobserve(entry.target);}}),{threshold:.08});revealItems.forEach(item=>revealObserver.observe(item));}else{revealItems.forEach(item=>item.classList.add('is-visible'));}
+})();
+</script>
+</body></html>
